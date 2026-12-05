@@ -6,6 +6,8 @@
     <types><members>*</members><name>Role</name></types>
     <types><members>*</members><name>ApexClass</name></types>
     <types><members>*</members><name>ApexTrigger</name></types>
-    <types><members>*</members><name>Flow</name></types>
+    <types><members>Stock_Level_Is_Low</members><name>Flow</name></types>
+    <types><members>Platform 1</members><members>Platform 2</members><members>Platform 3</members><name>Profile</name></types>
+    <types><members>Re_Plastic_Innovations_Plastic_Waste__c</members><name>SharingRules</name></types>
     <version>62.0</version>
 </Package>
